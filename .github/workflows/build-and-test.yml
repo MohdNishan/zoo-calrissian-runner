@@ -68,6 +68,14 @@ jobs:
       run: |
         hatch -e test run pip show eoap_cwlwrap
 
+    - name: Show eoap_cwlwrap source
+      run: |
+        hatch -e test run python << 'EOF'
+        from eoap_cwlwrap import wrap
+        import inspect
+        print(inspect.getsource(wrap))
+        EOF
+
     - name: Run Tests with Hatch
       run: |
         #hatch run test.py310:cov
