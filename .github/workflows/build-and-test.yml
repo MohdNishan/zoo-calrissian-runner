@@ -62,7 +62,11 @@ jobs:
 
     - name: Debug eoap_cwlwrap
       run: |
-        hatch -e test run python -c "from eoap_cwlwrap import wrap; import inspect; print('SIGNATURE:', inspect.signature(wrap))"
+        hatch -e test run python -c "from eoap_cwlwrap import wrap; import inspect; print(inspect.getfullargspec(wrap))"
+
+    - name: Debug eoap_cwlwrap version
+      run: |
+        hatch -e test run pip show eoap_cwlwrap
 
     - name: Run Tests with Hatch
       run: |
