@@ -7,7 +7,7 @@ on:
   push:
     branches: 
       - develop
-      - "feature/update(zoo-calrissian-runner)" 
+      - "feature/**"
   pull_request:
     branches: [ "main" ]
 
