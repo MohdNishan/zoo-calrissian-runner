@@ -5,7 +5,9 @@ name: Build and Test
 
 on:
   push:
-    branches: [ "develop" ]
+    branches: 
+      - develop
+      - "feature/update(zoo-calrissian-runner)" 
   pull_request:
     branches: [ "main" ]
 
